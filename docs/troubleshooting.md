@@ -10,3 +10,4 @@ Check logs with `tail -f /var/log/app.log`. Verify environment variables are set
 
 ### Database Connection Issues
 Ensure database host is reachable and credentials are correct in `config/database-config.json`.
+# Temporary note
