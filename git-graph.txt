@@ -1,4 +1,6 @@
-* bcc69a2 (HEAD -> main, tag: v1.1.0, tag: v1.0.0) docs: Update troubleshooting guide with proper content
+* 97ccb2d (HEAD -> main) docs: Add GIT_JOURNEY.md and all final artifacts
+* 2152482 docs: Generate CHANGELOG from git history
+* bcc69a2 (tag: v1.1.0, tag: v1.0.0) docs: Update troubleshooting guide with proper content
 * 00c3b17 Revert "bug: Accidentally added bad config (will be reverted)"
 * b1f3af4 bug: Accidentally added bad config (will be reverted)
 * a89654d (feature/another-feature) docs: Add performance notes to architecture
