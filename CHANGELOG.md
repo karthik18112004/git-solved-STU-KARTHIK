@@ -1,13 +1,10 @@
-# Changelog
-
-All notable changes to this project will be documented in this file.
-
-## [Unreleased]
-
-## [1.0.0] - 2026-03-06
-### Added
-- Initial project setup
-- Multi-environment configuration support
-- Production and development deployment scripts
-- System monitoring with environment-aware behavior
-- Comprehensive documentation
+- bcc69a2: docs: Update troubleshooting guide with proper content (Karthik, 9 seconds ago)
+- 00c3b17: Revert "bug: Accidentally added bad config (will be reverted)" (Karthik, 9 seconds ago)
+- b1f3af4: bug: Accidentally added bad config (will be reverted) (Karthik, 9 seconds ago)
+- a89654d: docs: Add performance notes to architecture (Karthik, 14 seconds ago)
+- f76e49a: feat: Add test feature for rebase demo (Karthik, 14 seconds ago)
+- d1db367: feat: Add monitoring dashboard script (Karthik, 18 seconds ago)
+- 4101dc3: docs: Add FAQ section to README (Karthik, 33 seconds ago)
+- 3fb3b2b: feat: Add deployment logging (Karthik, 33 seconds ago)
+- 7467c98: feat: Add complete project files - configs, scripts, docs, tests (Karthik, 40 seconds ago)
+- 3067969: init: Initial project setup with structure and .gitignore (Karthik, 72 seconds ago)
