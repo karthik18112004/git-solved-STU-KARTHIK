@@ -1,0 +1,13 @@
+* bcc69a2 (HEAD -> main, tag: v1.1.0, tag: v1.0.0) docs: Update troubleshooting guide with proper content
+* 00c3b17 Revert "bug: Accidentally added bad config (will be reverted)"
+* b1f3af4 bug: Accidentally added bad config (will be reverted)
+* a89654d (feature/another-feature) docs: Add performance notes to architecture
+* f76e49a feat: Add test feature for rebase demo
+* d1db367 (feature/new-feature2) feat: Add monitoring dashboard script
+| * 5a26804 (feature/new-feature) feat: Complete new feature with alert thresholds
+| * 690cacd feat: Add new monitoring dashboard feature
+|/  
+* 4101dc3 docs: Add FAQ section to README
+* 3fb3b2b feat: Add deployment logging
+* 7467c98 feat: Add complete project files - configs, scripts, docs, tests
+* 3067969 init: Initial project setup with structure and .gitignore

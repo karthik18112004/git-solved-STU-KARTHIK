@@ -1,0 +1,4 @@
+  feature/another-feature
+  feature/new-feature
+  feature/new-feature2
+* main
