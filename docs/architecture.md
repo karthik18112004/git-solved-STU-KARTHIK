@@ -39,3 +39,6 @@ DevOps Simulator follows a microservices architecture designed for high availabi
 ## Security
 - **Production**: SSL/TLS encryption, strict access controls
 - **Development**: Relaxed security for easier debugging
+
+## Performance Notes
+Target: 99.9% uptime SLA
