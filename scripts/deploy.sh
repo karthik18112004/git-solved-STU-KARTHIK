@@ -34,3 +34,6 @@ else
 fi
 
 echo "Deployment completed successfully!"
+
+# Log deployment
+echo "Deployment logged at $(date)" >> /tmp/deploy.log
