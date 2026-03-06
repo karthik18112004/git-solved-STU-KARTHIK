@@ -1,4 +1,8 @@
-* 97ccb2d (HEAD -> main) docs: Add GIT_JOURNEY.md and all final artifacts
+* 71ef3a9 (HEAD -> main) docs: Add environment setup guide
+* e84107f docs: Add health check troubleshooting section
+* 1587568 feat: Add health check script for load balancer
+* 9b1e665 docs: Update final artifacts with complete git graph
+* 97ccb2d docs: Add GIT_JOURNEY.md and all final artifacts
 * 2152482 docs: Generate CHANGELOG from git history
 * bcc69a2 (tag: v1.1.0, tag: v1.0.0) docs: Update troubleshooting guide with proper content
 * 00c3b17 Revert "bug: Accidentally added bad config (will be reverted)"
