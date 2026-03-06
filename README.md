@@ -43,3 +43,7 @@ export NODE_ENV=development
 npm install
 npm run dev
 ```
+## FAQ
+
+**Q: How do I switch environments?**
+A: Set the DEPLOY_ENV or NODE_ENV environment variable before running scripts.
