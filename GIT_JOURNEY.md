@@ -3,7 +3,7 @@
 ## Student Information
 - **Name**: Karthik
 - **Student ID**: STU-KARTHIK
-- **Repository**: https://github.com/YOUR-USERNAME/git-solved-STU-KARTHIK
+- **Repository**: https://github.com/karthik18112004/git-solved-STU-KARTHIK
 - **Date Started**: 2026-03-06
 - **Date Completed**: 2026-03-06
 
@@ -47,8 +47,8 @@ Cloned the instructor's repository (`git-mastery-challenge-template`) which cont
 ```
 instructor  https://github.com/Partnrnetwork/git-mastery-challenge-template.git (fetch)
 instructor  https://github.com/Partnrnetwork/git-mastery-challenge-template.git (push)
-origin      https://github.com/YOUR-USERNAME/git-solved-STU-KARTHIK.git (fetch)
-origin      https://github.com/YOUR-USERNAME/git-solved-STU-KARTHIK.git (push)
+origin      https://github.com/karthik18112004/git-solved-STU-KARTHIK.git (fetch)
+origin      https://github.com/karthik18112004/git-solved-STU-KARTHIK.git (push)
 ```
 
 ---

@@ -1,4 +1,4 @@
-origin  https://github.com/YOUR-USERNAME/git-solved-STU-KARTHIK.git (fetch)
-origin  https://github.com/YOUR-USERNAME/git-solved-STU-KARTHIK.git (push)
+origin  https://github.com/karthik18112004/git-solved-STU-KARTHIK.git (fetch)
+origin  https://github.com/karthik18112004/git-solved-STU-KARTHIK.git (push)
 instructor  https://github.com/Partnrnetwork/git-mastery-challenge-template.git (fetch)
 instructor  https://github.com/Partnrnetwork/git-mastery-challenge-template.git (push)
