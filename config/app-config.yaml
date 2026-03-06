@@ -19,3 +19,4 @@ development:
   hot_reload: false
   debug_mode: false
   mock_apis: false
+BUG: bad configuration
